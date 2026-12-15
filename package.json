@@ -1,0 +1,21 @@
+{
+  "name": "namma_qa_playwright_practicess_live",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Loginpage.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NaveenCB22/Namma_Qa_Naveen_CBrepo.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NaveenCB22/Namma_Qa_Naveen_CBrepo/issues"
+  },
+  "homepage": "https://github.com/NaveenCB22/Namma_Qa_Naveen_CBrepo#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
